@@ -66,53 +66,46 @@ export const Builder = (props: BuilderProps) => {
   };
 
   const updatePart = (partType: PartType, partName: PartName) => {
+    let newParts = submarine.parts;
     switch (partType) {
       case 'hull':
-        setSubmarine({
-          ...submarine,
-          parts: makeSubmarineParts(
-            partName,
-            sub.sternName,
-            sub.bowName,
-            sub.bridgeName,
-          ),
-        });
+        newParts = makeSubmarineParts(
+          partName,
+          sub.sternName,
+          sub.bowName,
+          sub.bridgeName,
+        );
         break;
       case 'stern':
-        setSubmarine({
-          ...submarine,
-          parts: makeSubmarineParts(
-            sub.hullName,
-            partName,
-            sub.bowName,
-            sub.bridgeName,
-          ),
-        });
+        newParts = makeSubmarineParts(
+          sub.hullName,
+          partName,
+          sub.bowName,
+          sub.bridgeName,
+        );
         break;
       case 'bow':
-        setSubmarine({
-          ...submarine,
-          parts: makeSubmarineParts(
-            sub.hullName,
-            sub.sternName,
-            partName,
-            sub.bridgeName,
-          ),
-        });
+        newParts = makeSubmarineParts(
+          sub.hullName,
+          sub.sternName,
+          partName,
+          sub.bridgeName,
+        );
         break;
       case 'bridge':
-        setSubmarine({
-          ...submarine,
-          parts: makeSubmarineParts(
-            sub.hullName,
-            sub.sternName,
-            sub.bowName,
-            partName,
-          ),
-        });
+        newParts = makeSubmarineParts(
+          sub.hullName,
+          sub.sternName,
+          sub.bowName,
+          partName,
+        );
         break;
     }
-    setParts(submarine.parts);
+    setSubmarine({
+      ...submarine,
+      parts: newParts,
+    });
+    setParts(newParts);
   };
 
   const updateRank = (rank: number) => {
@@ -192,9 +185,9 @@ export const Builder = (props: BuilderProps) => {
       </div>
       <div className={'col-span-2'}>
         {capacityFromParts > capacityFromRank ? (
-          <Badge value="!" size="large" severity="danger" />
+          <Badge value="Rank up required" size="large" severity="danger" />
         ) : null}{' '}
-        Capacity: {capacityFromParts} / {capacityFromRank}
+        Capacity:{capacityFromRank} / Need:{capacityFromParts}
       </div>
       <div className={'col-span-full my-3'}>Performance</div>
       <div className={'col-start-2'}>Hull</div>
