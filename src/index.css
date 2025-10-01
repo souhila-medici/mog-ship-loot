@@ -1,0 +1,16 @@
+@layer tailwind-base, primereact, components, tailwind-utilities;
+
+@import 'tailwindcss/theme.css' layer(tailwind-base);
+@import 'tailwindcss/preflight' layer(tailwind-base);
+
+@import 'primereact/resources/themes/lara-dark-blue/theme.css' layer(primereact);
+
+@import 'tailwindcss/utilities' layer(tailwind-utilities);
+
+@import 'primeicons/primeicons.css';
+
+@media (prefers-color-scheme: dark) {
+    html {
+        color-scheme: dark;
+    }
+}
