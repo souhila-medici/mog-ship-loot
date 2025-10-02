@@ -1,6 +1,10 @@
 {
   "name": "mog-ship-loot",
   "version": "1.0.0",
+  "description": "An SPA to find out which submarine can get which loot in Final Fantasy XIV.",
+  "homepage": "https://souhila-medici.github.io/mog-ship-loot/",
+  "repository": "github:souhila-medici/mog-ship-loot",
+  "author": "Souhila Medici <souhila.medici@gmail.com> (https://github.com/souhila-medici/)",
   "private": true,
   "license": "MIT",
   "type": "module",
