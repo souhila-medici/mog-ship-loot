@@ -13,8 +13,6 @@
     "build": "tsc && vite build",
     "test": "vitest",
     "preview": "vite preview",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
     "predeploy": "pnpm run build",
     "deploy": "gh-pages -d dist"
   },
