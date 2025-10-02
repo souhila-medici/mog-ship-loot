@@ -119,7 +119,7 @@ export const allRanks: Rank[] = [
   { rank: 102, capacity: 80, expToNext: 14158047, surveillance: 67, retrieval: 92, speed: 54, range: 84, favor: 60 },
   { rank: 103, capacity: 80, expToNext: 15829365, surveillance: 68, retrieval: 94, speed: 56, range: 86, favor: 62 },
   { rank: 104, capacity: 80, expToNext: 47488094, surveillance: 68, retrieval: 96, speed: 58, range: 88, favor: 64 },
-  { rank: 105, capacity: 80, expToNext: 17851658, surveillance: 7, retrieval: 100, speed: 60, range: 90, favor: 65 },
+  { rank: 105, capacity: 80, expToNext: 17851658, surveillance: 70, retrieval: 100, speed: 60, range: 90, favor: 65 },
   { rank: 106, capacity: 80, expToNext: 17649406, surveillance: 72, retrieval: 100, speed: 61, range: 91, favor: 66 },
   { rank: 107, capacity: 80, expToNext: 18090643, surveillance: 72, retrieval: 100, speed: 63, range: 92, favor: 67 },
   { rank: 108, capacity: 80, expToNext: 18542909, surveillance: 73, retrieval: 101, speed: 63, range: 93, favor: 69 },
