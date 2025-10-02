@@ -18,6 +18,14 @@ export const WelcomePanel = () => (
         3. Use the results to plan the voyage and maximize your returns!
       </div>
       <div className={'my-2'}>4. Profit!</div>
+      <div className={'pt-20 text-sm'}>
+        FINAL FANTASY is a registered trademark of SQUARE ENIX CO., LTD.
+        FINAL FANTASY XIV ©2010-2023 SQUARE ENIX CO., LTD. All Rights Reserved.
+      </div>
+      <div className={'text-sm'}>
+        Mog Ship Loot is a fan-made tool and is not affiliated with or endorsed
+        by SQUARE ENIX CO., LTD.
+      </div>
     </div>
   </div>
 );
